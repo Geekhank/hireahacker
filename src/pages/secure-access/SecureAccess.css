@@ -24,7 +24,6 @@
 .secure-access-result-icon { display: grid; place-items: center; width: 38px; height: 38px; margin: 0 auto 12px; border-radius: 50%; background: #f7ead9; color: #9a5b18; font-size: 21px; font-weight: 800; }
 .secure-access-result h2 { margin: 0 0 9px; color: #283943; font-size: 20px; }
 .secure-access-result p { margin: 0 0 20px; color: #697780; font-size: 13px; line-height: 1.6; }
-.secure-access-home { display: inline-block; margin-top: 20px; color: #60717a; text-decoration: none; font-size: 12px; }
 .secure-access-home:hover { color: #006d77; }
 .secure-access-page footer { margin-top: 24px; color: #87949b; font-size: 11px; }
 @media (max-width: 520px) { .secure-access-card { padding: 30px 22px; } .secure-access-eyebrow { margin-top: 34px; } }
