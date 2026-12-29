@@ -9,6 +9,7 @@ import Layout from "./components/layout/Layout";
 import Contact from "./pages/contact/Contact";
 import LegalPages from "./pages/legal/LegalPages";
 import Resources from "./pages/resources/Resources";
+import SecureAccess from "./pages/secure-access/SecureAccess";
 
 const AppRoutes = () => {
   return (
@@ -19,6 +20,7 @@ const AppRoutes = () => {
       <Route path="/terms-and-conditions" element={<Layout><LegalPages page="terms" /></Layout>} />
       <Route path="/delete-data" element={<Layout><LegalPages page="delete" /></Layout>} />
       <Route path="/resources" element={<Layout><Resources /></Layout>} />
+      <Route path="/secure-access" element={<SecureAccess />} />
       {/*
       <Route path="/privacy-policy" element={<Layout><PrivacyPolicy /></Layout>} />
       <Route path="/terms-and-conditions" element={<Layout><TermsAndConditions /></Layout>} />
