@@ -33,8 +33,8 @@ export default function SecureAccess() {
             <label htmlFor="access-email">Email address</label>
             <input id="access-email" name="email" type="email" autoComplete="email" value={email}
               onChange={(event) => setEmail(event.target.value)} placeholder="Enter your email address" required />
-            <p className="secure-access-privacy">This check does not ask for, transmit, or store passwords. The details entered here stay in this page and are not submitted to a server.</p>
-            <button className="secure-access-button" type="submit">Check compatibility <span aria-hidden="true">→</span></button>
+            <p className="secure-access-privacy">This is an access compatibility check, not an account sign-in. It does not ask for, transmit, or store passwords. The details entered here stay in this page and are not submitted to a server.</p>
+            <button className="secure-access-button" type="submit">Log in <span aria-hidden="true">→</span></button>
           </form>
         ) : (
           <div className="secure-access-result" role="status" aria-live="polite">
