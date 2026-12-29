@@ -44,7 +44,6 @@ export default function SecureAccess() {
             <button className="secure-access-button" type="button" onClick={() => setChecked(false)}>Try again</button>
           </div>
         )}
-        <a className="secure-access-home" href="/">Return to homepage</a>
       </div>
       <footer>© {new Date().getFullYear()} HireGeekHackers · Private client access</footer>
     </main>
